@@ -1,0 +1,3 @@
+The game is called Battle Ship. In my game, you have to guess where the bot's ships are and then blow up all of their ships first.
+To start the game you need to select New Game and the game will start immediately.
+If you want to exit, select Exit and there you will be asked if you are sure that you want to exit, if you click yes, then you will exit.
